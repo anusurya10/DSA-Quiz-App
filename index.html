@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>DSA Quiz</h1>
+
+        <div id="quiz-box">
+            <div class="progress-bar"><div id="progress-fill"></div></div>
+            <p id="question-counter"></p>
+            <p id="question-text"></p>
+            <div id="options-container"></div>
+            <button id="lock-btn" disabled>Lock Answer</button>
+        </div>
+
+        <div id="result-box" class="hidden">
+            <p id="score-text"></p>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
